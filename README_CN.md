@@ -93,7 +93,7 @@ npm start
 
 - `app/`、`lib/` — Next.js 媒体控制台、Qwen 与 Live Canvas 界面
 - `media/` — 本机媒体服务、Qwen 适配、macOS 音视频采集组件、内置数字人与 [SpeechLipSync](media/avatar-assets/SPEECH_LIPSYNC.md)、可选 [Node Audio Bridge 虚拟驱动](media/native/node-audio-driver/README.md)
-- `automation/obs-wecom/`、`scripts/`、`skills/obs-virtual-camera/` — 通话自动化调度、安装启动脚本与 Agent Skill
+- `automation/obs-wecom/`、`scripts/` — 通话自动化调度与安装启动脚本
 
 ## 隐私、许可证与商标声明
 

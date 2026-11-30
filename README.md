@@ -93,7 +93,7 @@ Open the console at `http://127.0.0.1:3070/` (OBS browser source uses `http://12
 
 - `app/`, `lib/` — Next.js media console, Qwen and Live Canvas panels
 - `media/` — Local media server, Qwen adapter, macOS capture/audio helpers, built-in 2D avatar with [SpeechLipSync](media/avatar-assets/SPEECH_LIPSYNC.md), and the optional [Node Audio Bridge driver](media/native/node-audio-driver/README.md)
-- `automation/obs-wecom/`, `scripts/`, `skills/obs-virtual-camera/` — Call lifecycle automation, setup/launch scripts, and agent skill
+- `automation/obs-wecom/`, `scripts/` — Call lifecycle automation and setup/launch scripts
 
 ## Privacy, license, and trademarks
 
