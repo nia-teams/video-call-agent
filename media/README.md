@@ -1,6 +1,6 @@
 # 本机媒体服务
 
-按[项目配置说明](../README_CN.md#配置)准备项目后，运行 `npm run studio` 启动控制台，不开启企微通话监控。生产运行先执行 `npm run build:studio -- --webpack`，再执行 `npm run studio:production`。自定义 Node 服务提供媒体 API。
+按[项目配置说明](../README_CN.md#2-配置-env)准备项目后，运行 `npm run studio` 启动控制台，不开启企微通话监控。生产运行先执行 `npm run build:studio -- --webpack`，再执行 `npm run studio:production`。自定义 Node 服务提供媒体 API。
 
 ## 媒体来源
 

@@ -48,7 +48,7 @@ task_install_exit() {
   printf '%s\n' '✅ 必装依赖检查通过。'
   if (( task_skip_driver )); then printf '%s\n' '本次跳过驱动安装；完整自动通话流程仍需要 Node Audio Bridge 及两个已加载的设备。'; fi
   if (( ! task_check_only )); then
-    printf '%s\n' '下一步见 README_CN.md 第 3—7 节：授权 macOS 权限 → 开启 OBS WebSocket → 登录企微 → 配置千问密钥。'
+    printf '%s\n' '下一步见 README_CN.md「快速开始」第 2—3 节和 docs/NEW_MAC_SETUP.md：配置 .env → 授权 macOS 权限与 OBS 相机扩展 → 登录企微 → 启动服务。'
     printf '%s\n' "启动：npm --prefix \"$task_root\" start"
     if [[ -n "${task_node_bin:-}" ]]; then printf '%s\n' "本终端使用 npm 前可执行：export PATH=\"$task_node_bin:\$PATH\""; fi
   fi

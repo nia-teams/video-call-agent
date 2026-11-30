@@ -1,6 +1,6 @@
 # Qwen 实时语音
 
-按[项目配置说明](../README_CN.md#配置)填写 `DASHSCOPE_API_KEY` 和 `QWEN_REALTIME_URL`；不使用 Qwen 时同时留空。端点可用性取决于账号、模型与音色权限。客户端只连接本机媒体服务；服务端将密钥发给指定端点，不跟随重定向。
+按[项目配置说明](../README_CN.md#2-配置-env)填写 `DASHSCOPE_API_KEY` 和 `QWEN_REALTIME_URL`；不使用 Qwen 时同时留空。端点可用性取决于账号、模型与音色权限。客户端只连接本机媒体服务；服务端将密钥发给指定端点，不跟随重定向。
 
 ## 端点、模型与音色
 
