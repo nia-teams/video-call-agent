@@ -1,11 +1,13 @@
 #!/bin/bash
 set -euo pipefail
 task_root="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/.." && pwd)"
-task_auto="$task_root/automation/obs-wecom"
 if [[ $# -gt 1 || ( $# -eq 1 && "$1" != --check ) ]]; then
   printf '%s\n' '支持的参数只有 --check（只读检查）。' >&2
   exit 1
 fi
+source "$task_root/scripts/project-path.sh"
+task_check_project_path "$task_root"
+task_auto="$task_root/automation/obs-wecom"
 source "$task_root/scripts/node-runtime.sh"
 source "$task_root/scripts/automation-runtime.sh"
 task_prepare_automation "$task_root"

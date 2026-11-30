@@ -71,7 +71,13 @@ npm run start:check
 npm start
 ```
 
-Open the console at `http://127.0.0.1:3070/` (OBS browser source uses `http://127.0.0.1:3070/studio/output`) and place a test call with a consenting tester. If WeCom's newer hover-style camera button needs one-time calibration on a new Mac, run `npm run camera:calibrate` during a test call (see [camera compatibility notes](automation/obs-wecom/CAMERA_COMPATIBILITY.md)).
+Open the console at `http://127.0.0.1:3070/` (OBS browser source uses `http://127.0.0.1:3070/studio/output`) and place a test call with a consenting tester.
+
+#### First-run notes
+
+1. **Grant browser audio permissions first:** The first connection will not succeed until you click **Authorize & refresh audio devices** in the Chrome console and allow microphone access. If Chrome blocks autoplay, click **Connect Qwen** once to enable audio playback, then reconnect or place a new test call.
+2. **Select the camera manually if auto-switch fails:** WeCom camera menus and buttons vary across versions, so automatic camera selection may fail. Manually choose **OBS Virtual Camera** from the call's camera device list, or run `npm run camera:calibrate` during a test call for newer hover-style buttons (see [camera compatibility notes](automation/obs-wecom/CAMERA_COMPATIBILITY.md)).
+3. **Reconnect once if the avatar appears distorted on first display:** If the built-in 2D avatar looks distorted the very first time it renders, disconnect and reconnect once to restore normal display.
 
 ## Common commands
 

@@ -1,6 +1,8 @@
 #!/bin/bash
 set -euo pipefail
 task_root="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/.." && pwd)"
+source "$task_root/scripts/project-path.sh"
+task_check_project_path "$task_root"
 source "$task_root/scripts/node-runtime.sh"
 source "$task_root/scripts/automation-runtime.sh"
 task_prepare_automation "$task_root"
